@@ -1,9 +1,0 @@
-transaction_id,transaction_date,merchant,is_disputed
-TX001,2026-11-02,Harbor Cafe,true
-TX002,2026-11-08,Harbor Cafe,true
-TX003,2026-11-19,Harbor Cafe,true
-TX004,2026-11-04,Oak Market,true
-TX005,2026-11-17,Oak Market,true
-TX006,2026-11-21,Harbor Cafe,false
-TX007,2026-10-31,Oak Market,true
-TX008,2026-12-01,Oak Market,true
